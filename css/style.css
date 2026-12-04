@@ -1,0 +1,153 @@
+:root{   
+    --primary-color: #d77a61;
+    --secondary-color:#223843 ; 
+    --Tertiary-color:#dbd3d8;
+    --Quaternary-color:#eff1f3;  
+    --Quinary-color:#d8b4a0 ; 
+    --fs: clamp(1.125rem, 1vh+ 0.625rem,1.1875rem)     
+
+}
+
+.form-row{  
+    margin-bottom: 2.6875em;
+}  
+.headbox{  
+background-color: var(--primary-color);    
+margin-bottom: 0px;
+
+}
+body{ 
+    background-color: var(--Quaternary-color);  
+    margin: 0px; 
+    padding: 0PX;   
+    
+}   
+
+html, body{  
+    margin: 0%; 
+    padding: 0px ;
+    font-size: var(--fs);
+}
+header{ 
+    margin: 0em;  
+    text-align: center;
+    display: flow-root;  
+    font-size: 2.5em;
+}
+.fotbox{  
+
+    text-align: center; 
+    background-color:var(--primary-color);  
+    border-style: solid ; 
+    border-width: 1px; 
+    border-color:var(--Tertiary-color) ;    
+    color: #000; 
+    
+    
+}      
+.h1m{  
+    font-size: 2.5em
+    ;
+}
+.h2m{ 
+    font-size: 2.0625;
+}
+.pm{  
+    font-size: 1.5em;
+}
+.imagesl{ 
+ width: 95em; 
+ height: 25em; 
+ margin-bottom: 1.5em;  
+ float:right;
+
+} 
+.clear{  
+    clear: both;
+}
+nav{  
+    display: block; 
+    width: 100%;   
+    text-align: center;  
+    font-size: 1.3em; 
+    margin: 0e;   
+
+}     
+ul{ 
+    overflow: hidden;   
+    background-color: var(--secondary-color); 
+     list-style-type: none; 
+     padding: 0;  
+     margin: 0;
+}
+li{ 
+    float: left;  
+    font-size: 1.5em;  
+
+}
+nav ul li a{ 
+    display: inline-block; 
+    padding: 0.625em;    
+    text-decoration: none;  
+    
+}
+a:link{  
+color: var(--Quaternary-color)
+} 
+a:hover{  
+color: #1c083b;
+}  
+a:visited{  
+color: #760ebb;
+} 
+fieldset{
+    width: 20em;
+} 
+.imageleft{  
+    float:right; 
+    width: 40%;   
+    margin-bottom: 1.4em;   
+    padding: 1.5em;
+} 
+.artilemai{  
+    margin-bottom: 5em; 
+    padding: 2em;
+}  
+.pab{  
+    margin: 1em;
+    font: 2em sans-serif;;
+}  
+
+.activeb{   
+background-color: var(--Quinary-color);
+}  
+td, th{  
+    border: 0.0625em solid #000; 
+    font-size: 1.5em;
+} 
+.infobox1 { 
+float: right;  
+border: solid  0.125em var(--Tertiary-color);  
+margin: 0;
+}
+.infobox2 { 
+float:right;  
+border: solid  0.125em var(--Tertiary-color);      
+margin: 0;  
+margin-left: 0.125;
+}
+.infobox3{ 
+float:right;  
+border: solid  0.125em var(--Tertiary-color);  
+margin: 0;
+}  
+.infoli{ 
+list-style-type: none; 
+
+}  
+.uldewst{  
+width: 25%;
+}    
+.page{   
+    margin-bottom: 40em;
+}
